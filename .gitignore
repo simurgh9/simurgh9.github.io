@@ -23,3 +23,6 @@ hugo.linux
 
 # full images
 .original/
+
+# test files
+/content/test/
